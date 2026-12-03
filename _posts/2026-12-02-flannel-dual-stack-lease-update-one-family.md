@@ -5,7 +5,7 @@ date: 2026-12-02
 project: flannel
 pr: https://github.com/flannel-io/flannel/pull/2610
 status: merged
-tags: [infrastructure, kubernetes, go]
+tags: [infrastructure, go, networking]
 ---
 
 In flannel's kube subnet manager, a dual-stack node that changed only its IPv4 public address, or only its IPv6 one, sent no lease event to the other nodes. I sent the fix ([PR #2610](https://github.com/flannel-io/flannel/pull/2610), merged 2026-11-19). It changes nine lines of `handleUpdateLeaseEvent` and adds one table test. The PR links no issue.
