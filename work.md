@@ -3,10 +3,15 @@ layout: page
 title: Work
 permalink: /work/
 ---
-363 merged pull requests in 128 repositories under 108 GitHub owners (organizations and users). Dates are UTC. Days counts whole 24-hour periods from open to merge. Updated 2026-11-27.
+368 merged pull requests in 130 repositories under 109 GitHub owners (organizations and users). Dates are UTC. Days counts whole 24-hour periods from open to merge. Updated 2026-12-04.
 
 | Merged | Repository | Pull request | Link | Days to merge |
 |---|---|---|---|---|
+| 2026-12-03 | [kaito-project/kaito](https://github.com/kaito-project/kaito) | fix: preserve conflict status when loading an existing index | [#2434](https://github.com/kaito-project/kaito/pull/2434) | 46 |
+| 2026-12-02 | [k3s-io/docs](https://github.com/k3s-io/docs) | Document tolerations for Helm Jobs | [#633](https://github.com/k3s-io/docs/pull/633) | 0 |
+| 2026-11-27 | [rancher/system-upgrade-controller](https://github.com/rancher/system-upgrade-controller) | Declare the Pod volumes used by the prepare container | [#502](https://github.com/rancher/system-upgrade-controller/pull/502) | 0 |
+| 2026-11-27 | [gabriel-vasile/mimetype](https://github.com/gabriel-vasile/mimetype) | dbf: detect Visual FoxPro tables with memo fields | [#856](https://github.com/gabriel-vasile/mimetype/pull/856) | 32 |
+| 2026-11-27 | [helmfile/helmfile](https://github.com/helmfile/helmfile) | fix: follow the rest of the path after a map\[string\]string key in get | [#2912](https://github.com/helmfile/helmfile/pull/2912) | 0 |
 | 2026-11-27 | [olekukonko/tablewriter](https://github.com/olekukonko/tablewriter) | fix: honor Behavior.TrimLine in WithConfig | [#372](https://github.com/olekukonko/tablewriter/pull/372) | 0 |
 | 2026-11-27 | [k8sgpt-ai/k8sgpt](https://github.com/k8sgpt-ai/k8sgpt) | fix: do not require resource limits on KEDA scale targets | [#1969](https://github.com/k8sgpt-ai/k8sgpt/pull/1969) | 0 |
 | 2026-11-27 | [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | fix(cluster): keep the Ray Dashboard port when init falls back to manual entry | [#1286](https://github.com/AlexsJones/llmfit/pull/1286) | 0 |
