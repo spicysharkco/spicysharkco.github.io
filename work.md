@@ -3,10 +3,12 @@ layout: page
 title: Work
 permalink: /work/
 ---
-368 merged pull requests in 130 repositories under 109 GitHub owners (organizations and users). Dates are UTC. Days counts whole 24-hour periods from open to merge. Updated 2026-12-04.
+370 merged pull requests in 130 repositories under 109 GitHub owners (organizations and users). Dates are UTC. Days counts whole 24-hour periods from open to merge. Updated 2026-12-09.
 
 | Merged | Repository | Pull request | Link | Days to merge |
 |---|---|---|---|---|
+| 2026-12-08 | [metallb/metallb](https://github.com/metallb/metallb) | build: bump Go toolchain to 1.26.11 | [#3198](https://github.com/metallb/metallb/pull/3198) | 18 |
+| 2026-12-05 | [dundee/gdu](https://github.com/dundee/gdu) | fix(analyze): keep empty directories in ZIP archives | [#792](https://github.com/dundee/gdu/pull/792) | 8 |
 | 2026-12-03 | [kaito-project/kaito](https://github.com/kaito-project/kaito) | fix: preserve conflict status when loading an existing index | [#2434](https://github.com/kaito-project/kaito/pull/2434) | 46 |
 | 2026-12-02 | [k3s-io/docs](https://github.com/k3s-io/docs) | Document tolerations for Helm Jobs | [#633](https://github.com/k3s-io/docs/pull/633) | 0 |
 | 2026-11-27 | [rancher/system-upgrade-controller](https://github.com/rancher/system-upgrade-controller) | Declare the Pod volumes used by the prepare container | [#502](https://github.com/rancher/system-upgrade-controller/pull/502) | 0 |
