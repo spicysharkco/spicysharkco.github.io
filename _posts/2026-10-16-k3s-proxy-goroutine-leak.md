@@ -5,6 +5,7 @@ date: 2026-10-16
 project: k3s
 pr: https://github.com/k3s-io/k3s/pull/14811
 status: merged
+selected: "proxy leak and data race fixed"
 tags: [kubernetes, go, concurrency]
 ---
 

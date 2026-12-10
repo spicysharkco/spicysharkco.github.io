@@ -5,6 +5,7 @@ date: 2026-12-02
 project: minio-go
 pr: https://github.com/minio/minio-go/pull/2334
 status: merged
+selected: "PutObject size mismatch now an error"
 tags: [infrastructure, go, object-storage]
 ---
 

@@ -5,6 +5,7 @@ date: 2026-10-16
 project: OpenCV
 pr: https://github.com/opencv/opencv/pull/30316
 status: merged
+selected: "stereo-depth buffer bounds fixed"
 tags: [media-vision, memory-safety, stereo]
 ---
 

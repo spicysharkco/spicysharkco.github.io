@@ -5,6 +5,7 @@ date: 2026-11-23
 project: llm-d-router
 pr: https://github.com/llm-d/llm-d-router/pull/3476
 status: merged
+selected: "prefix-cache capacity corrected"
 tags: [model-serving, go, caching]
 ---
 

@@ -5,6 +5,7 @@ date: 2026-12-02
 project: flannel
 pr: https://github.com/flannel-io/flannel/pull/2610
 status: merged
+selected: "dual-stack address changes reach every node"
 tags: [infrastructure, go, networking]
 ---
 

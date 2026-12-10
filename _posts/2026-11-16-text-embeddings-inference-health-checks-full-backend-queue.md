@@ -5,6 +5,7 @@ date: 2026-11-16
 project: Text Embeddings Inference
 pr: https://github.com/huggingface/text-embeddings-inference/pull/952
 status: merged
+selected: "server crash under health checks fixed"
 tags: [model-serving, rust, concurrency]
 ---
 

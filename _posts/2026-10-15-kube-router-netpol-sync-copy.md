@@ -5,6 +5,7 @@ date: 2026-10-15
 project: kube-router
 pr: https://github.com/cloudnativelabs/kube-router/pull/2192
 status: merged
+selected: "320× faster netpol sync (benchmark)"
 tags: [kubernetes, performance, networking, go]
 ---
 

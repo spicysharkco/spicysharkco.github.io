@@ -5,6 +5,7 @@ date: 2026-11-16
 project: urllib3
 pr: https://github.com/urllib3/urllib3/pull/5316
 status: merged
+selected: "silently shortened raw deflate bodies fixed"
 tags: [observability-data, python, http]
 ---
 
