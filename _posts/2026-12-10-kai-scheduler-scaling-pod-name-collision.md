@@ -5,6 +5,7 @@ date: 2026-12-10
 project: KAI Scheduler
 pr: https://github.com/kai-scheduler/KAI-Scheduler/pull/2439
 status: merged
+selected: "GPU-sharing scaling Pod names no longer collide"
 tags: [infrastructure, go, autoscaling]
 ---
 

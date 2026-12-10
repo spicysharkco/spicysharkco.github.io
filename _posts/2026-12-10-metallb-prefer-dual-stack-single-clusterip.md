@@ -5,6 +5,7 @@ date: 2026-12-10
 project: MetalLB
 pr: https://github.com/metallb/metallb/pull/3161
 status: merged
+selected: "PreferDualStack addresses no longer flap"
 tags: [infrastructure, go, networking]
 ---
 
