@@ -5,6 +5,7 @@ date: 2026-11-23
 project: Litestream
 pr: https://github.com/benbjohnson/litestream/pull/1576
 status: merged
+selected: "WebDAV restore by timestamp fixed"
 tags: [data, go, webdav]
 ---
 
