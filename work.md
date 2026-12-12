@@ -3,10 +3,11 @@ layout: page
 title: Work
 permalink: /work/
 ---
-370 merged pull requests in 130 repositories under 109 GitHub owners (organizations and users). Dates are UTC. Days counts whole 24-hour periods from open to merge. Updated 2026-12-09.
+371 merged pull requests in 131 repositories under 110 GitHub owners (organizations and users). Dates are UTC. Days counts whole 24-hour periods from open to merge. Updated 2026-12-12.
 
 | Merged | Repository | Pull request | Link | Days to merge |
 |---|---|---|---|---|
+| 2026-12-11 | [getsops/sops](https://github.com/getsops/sops) | Skip sequence comments when resolving numeric tree paths | [#2344](https://github.com/getsops/sops/pull/2344) | 29 |
 | 2026-12-08 | [metallb/metallb](https://github.com/metallb/metallb) | build: bump Go toolchain to 1.26.11 | [#3198](https://github.com/metallb/metallb/pull/3198) | 18 |
 | 2026-12-05 | [dundee/gdu](https://github.com/dundee/gdu) | fix(analyze): keep empty directories in ZIP archives | [#792](https://github.com/dundee/gdu/pull/792) | 8 |
 | 2026-12-03 | [kaito-project/kaito](https://github.com/kaito-project/kaito) | fix: preserve conflict status when loading an existing index | [#2434](https://github.com/kaito-project/kaito/pull/2434) | 46 |
