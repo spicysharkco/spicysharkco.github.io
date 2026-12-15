@@ -1,6 +1,7 @@
 ---
 layout: post
 title: "Why urllib3 kept returning the same gzip member"
+description: "In urllib3 2.6.0 to 2.8.0, bounded streaming reads could return a gzip member twice and exhaust memory (CVE-2026-141413). The cause, the fix and the test."
 date: 2026-12-15
 project: urllib3
 pr: https://github.com/urllib3/urllib3/pull/5315
